@@ -1,0 +1,6 @@
+{
+  "name": "Chip Design Learning Dashboard",
+  "description": "An interactive learning dashboard for Chip Design, Verilog, simulation, and verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
